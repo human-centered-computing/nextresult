@@ -118,3 +118,11 @@ Each future subfolder needs a descriptive README linked from this file. Preserve
 **Next step:** Co-design an outcome and evidence schema with institutional stakeholders and rights specialists; define a lawful evaluation protocol and only then prototype limited integration with task/project workflows.
 
 [NextLife overview](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md) · [NextAgora impact discussion](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.md)
+
+## 2026-12-01 local pilot
+
+Local pilot receives invitation/owner self-report events from the designated nextvoice-result-writer client only, with institution/audience/operation checks. It provides transparent distributions and response coverage. Self-report is not independently verified human benefit. Raw owner identity and internal notes are excluded. See [implementation boundary and Docker commands](IMPLEMENTATION.md). Earlier framework planning remains historical; independent production review is pending.
+
+## Versioned NextVoice assessments
+
+V2 preserves original V1 records/receipts and backfills answered assessments to revision 1. The dedicated writer may send revised/withdrawn events; current state advances only to a higher revision, duplicate event IDs require the original fingerprint, and late invitations/older answers cannot erase newer evidence. Legacy revision-free V1 events remain accepted. Withdrawn scores are null and excluded from aggregate counts/means/distribution; withdrawal status remains visible. Canonical `assessment_status` is authoritative; the original constrained `rating_status` column mirrors withdrawals as DECLINED for migration compatibility. Deploy this receiver before upgrading Voice V8. Database volumes and receipts must be preserved.
