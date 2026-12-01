@@ -117,3 +117,7 @@ Tartışma ve bilimsel değerlendirme NextAgora'da, uygulama mimarisi burada gel
 **İlk geliştirme adımı:** İlgili insanlarla birlikte sonuç veri modelini, kanıt ölçütlerini, hukuki güvenceleri ve değerlendirme yetkilerini tanımlamak; ardından yetkili ve sınırlı bir pilot geliştirmek.
 
 [NextLife ana sayfa](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.tr.md) · [İnsan Merkezli Etki Değerlendirmesi tartışması](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.tr.md)
+
+## 2026-12-01 local pilot
+
+Local pilot receives invitation/owner self-report events from the designated nextvoice-result-writer client only, with institution/audience/operation checks. It provides transparent distributions and response coverage. Self-report is not independently verified human benefit. Raw owner identity and internal notes are excluded. See [implementation boundary and Docker commands](IMPLEMENTATION.md). Earlier framework planning remains historical; independent production review is pending.

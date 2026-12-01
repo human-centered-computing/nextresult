@@ -1,0 +1,41 @@
+name: hcc-nextresult
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: nextresult
+      POSTGRES_USER: nextresult
+      POSTGRES_PASSWORD: ${NEXTRESULT_DB_PASSWORD:?Prepare private database credential}
+    volumes: ["data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nextresult -d nextresult"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  api:
+    image: hcc/nextresult:harran-local
+    build:
+      context: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ISSUER_URI: ${NEXTID_ISSUER}
+      JWKS_URI: http://hcc-nextid:8080/realms/${NEXTID_REALM}/protocol/openid-connect/certs
+      INSTITUTION_ID: ${NEXTORG_INSTITUTION_ID}
+      DATABASE_URL: jdbc:postgresql://db:5432/nextresult
+      DB_USER: nextresult
+      DB_PASSWORD: ${NEXTRESULT_DB_PASSWORD}
+    ports: ["127.0.0.1:8203:8105"]
+    networks:
+      default:
+      ingress:
+        aliases: [hcc-nextresult-api]
+    restart: unless-stopped
+volumes:
+  data:
+networks:
+  ingress:
+    external: true
+    name: ${HCC_INGRESS_NETWORK}

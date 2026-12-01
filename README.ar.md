@@ -118,3 +118,7 @@ NextResult: تركيب الأدلة بما يلائم الخصوصية
 **الخطوة التالية:** شارك أصحاب المصلحة المؤسسيين واختصاصيي الحقوق في تصميم مخطط للنتائج والأدلة؛ حدد بروتوكول تقييم قانونيًا ثم أنشئ نموذجًا أوليًا لتكامل محدود مع مسارات المهام والمشاريع فقط.
 
 [نظرة عامة على NextLife](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md) · [نقاش الأثر في NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.md)
+
+## 2026-12-01 local pilot
+
+Local pilot receives invitation/owner self-report events from the designated nextvoice-result-writer client only, with institution/audience/operation checks. It provides transparent distributions and response coverage. Self-report is not independently verified human benefit. Raw owner identity and internal notes are excluded. See [implementation boundary and Docker commands](IMPLEMENTATION.md). Earlier framework planning remains historical; independent production review is pending.
