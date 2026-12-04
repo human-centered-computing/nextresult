@@ -47,4 +47,18 @@ class ApiTests {
   var conflict=evidence(id,false);conflict.put("type","voice.benefit_revised.v1");conflict.put("revision",3);ingest(conflict,409);
   var restored=evidence(id,false);restored.put("type","voice.benefit_revised.v1");restored.put("revision",4);restored.put("score",7);ingest(restored,200);assertEquals(7,db.queryForObject("select score from benefit_assessments",Integer.class));
  }
+ @Test void moduleResultsDoNotAttributeVoiceEvidenceToOtherModules()throws Exception{
+  ingest(evidence(UUID.randomUUID(),false),200);String auth="Bearer "+token("nextlife-web",INSTITUTION,"nextresult.view");
+  mvc.perform(get("/api/nextresult/modules/nextvoice/results").header("Authorization",auth)).andExpect(status().isOk()).andExpect(jsonPath("$.moduleId").value("nextvoice")).andExpect(jsonPath("$.availability").value("AVAILABLE")).andExpect(jsonPath("$.items.length()").value(1)).andExpect(jsonPath("$.independentlyVerified").value(false));
+  mvc.perform(get("/api/nextresult/modules/nextai/results").header("Authorization",auth)).andExpect(status().isOk()).andExpect(jsonPath("$.moduleId").value("nextai")).andExpect(jsonPath("$.availability").value("NOT_CONNECTED")).andExpect(jsonPath("$.items.length()").value(0));
+ }
+ @Test void moduleResultsKeepRoleInstitutionAndInputBoundaries()throws Exception{
+  mvc.perform(get("/api/nextresult/modules/nextvoice/results")).andExpect(status().isUnauthorized());
+  mvc.perform(get("/api/nextresult/modules/nextvoice/results").header("Authorization","Bearer "+token("nextlife-web",INSTITUTION,"nextvoice.view"))).andExpect(status().isForbidden());
+  mvc.perform(get("/api/nextresult/modules/nextvoice/results").header("Authorization","Bearer "+token("nextlife-web",UUID.randomUUID().toString(),"nextresult.view"))).andExpect(status().isForbidden());
+  String auth="Bearer "+token("nextlife-web",INSTITUTION,"nextresult.view");
+  mvc.perform(get("/api/nextresult/modules/nextvoice/results?page=-1").header("Authorization",auth)).andExpect(status().isBadRequest());
+  mvc.perform(get("/api/nextresult/modules/not-a-module/results").header("Authorization",auth)).andExpect(status().isBadRequest());
+ }
+
 }
