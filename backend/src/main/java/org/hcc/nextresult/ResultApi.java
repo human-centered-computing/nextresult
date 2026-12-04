@@ -2,7 +2,7 @@ package org.hcc.nextresult;
 import java.util.*;
 import java.time.*;
 import java.security.MessageDigest;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -38,7 +38,7 @@ class ResultApi {
  @GetMapping("/summary") ResponseEntity<?> summary(@AuthenticationPrincipal Jwt jwt){access.require(jwt,"view");var counts=db.queryForMap("select count(*) as invitations,count(answered_at) as answered,count(score) as rated,avg(score) as mean_score from benefit_assessments where institution_id=? and assessment_status<>'WITHDRAWN'",access.institution);var result=new LinkedHashMap<String,Object>();result.put("evidenceLevel","SELF_REPORTED_USEFULNESS");result.put("counts",counts);result.put("distribution",db.queryForList("select score,count(*) as count from benefit_assessments where institution_id=? and assessment_status<>'WITHDRAWN' and score is not null group by score order by score",access.institution));result.put("statuses",db.queryForList("select assessment_status as rating_status,count(*) as count from benefit_assessments where institution_id=? group by assessment_status",access.institution));result.put("independentlyVerified",false);return ok(result);}
  private static Object timestamp(String value){if(value==null)return null;try{return java.sql.Timestamp.from(Instant.parse(value));}catch(Exception error){throw error(HttpStatus.BAD_REQUEST);}}
  private String hash(Object value){try{return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(canonical(value)));}catch(Exception error){throw new IllegalStateException(error);}}
- private byte[] canonical(Object value)throws Exception{var node=json.valueToTree(value);if(value instanceof Evidence e&&e.revision()==0)((com.fasterxml.jackson.databind.node.ObjectNode)node).remove("revision");return json.writeValueAsBytes(node);}
+ private byte[] canonical(Object value)throws Exception{var node=json.valueToTree(value);if(value instanceof Evidence e&&e.revision()==0)((tools.jackson.databind.node.ObjectNode)node).remove("revision");return json.writeValueAsBytes(node);}
  private static ResponseStatusException error(HttpStatus status){return new ResponseStatusException(status,"result_evidence_rejected");}
  private static ResponseEntity<?> ok(Object value){return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(value);}
 }
