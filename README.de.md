@@ -120,18 +120,18 @@ NextResult soll **zwei technisch getrennte Datenbereiche** verwalten: (1) vertra
 
 **Freigabeprozess:** Rechtlicher Zweck und Zuständigkeit → Datenminimierung → Re-Identifizierungs- und Verknüpfungsrisiko prüfen (auch kleine Gruppen und verschiedene Berichtsversionen) → Aggregation/Verallgemeinerung/Unterdrückung → fachliche und menschenrechtliche Prüfung → **verantwortliche menschliche Freigabe** → versionierte Veröffentlichung und Einspruch/Korrektur. Wenn hinreichende Anonymität nicht erreicht werden kann, **keinen Einzelfall öffentlich machen**. Die Entfernung von Namen oder Hashes allein genügt nicht.
 
-**Regeln:** [PUBLICATION_POLICY.de.md](PUBLICATION_POLICY.de.md) · [EN](PUBLICATION_POLICY.md) · [TR](PUBLICATION_POLICY.tr.md). Eine tatsächliche Veröffentlichungsfunktion existiert noch nicht.
+**Regeln:** [PUBLICATION_POLICY.de.md](PUBLICATION_POLICY.de.md) · [EN](PUBLICATION_POLICY.de.md) · [TR](PUBLICATION_POLICY.tr.md). Eine tatsächliche Veröffentlichungsfunktion existiert noch nicht.
 
 ## Zuständigkeiten und mögliche Integrationen
 
 | Modul | Aufgabe |
 | --- | --- |
 | Geplantes **NextVoice** | Rückmeldungen erfassen und zulässige Ergebnisse an die Beteiligten zurückmelden |
-| [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) | Konsultation und zulässige Abstimmungen bei Wahrung des Wahlgeheimnisses |
-| [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) | Einzelaufgaben und Nachweis ihrer Durchführung |
+| [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.de.md) | Konsultation und zulässige Abstimmungen bei Wahrung des Wahlgeheimnisses |
+| [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.de.md) | Einzelaufgaben und Nachweis ihrer Durchführung |
 | [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.de.md) | Institutionelle Transformationsprojekte planen und steuern |
 | **NextResult** | Menschliche Wirkungen, Belege, Schäden und die verantwortliche Überprüfung zusammenführen |
-| [NextReport](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.md), [NextLog](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextLog/README.md), [NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.md) | Künftig Berichte, Audit-Trail und formale Freigaben unterstützen |
+| [NextReport](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.de.md), [NextLog](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextLog/README.de.md), [NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.de.md) | Künftig Berichte, Audit-Trail und formale Freigaben unterstützen |
 
 ## Wissenschaftlicher Kontext
 

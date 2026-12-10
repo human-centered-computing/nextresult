@@ -127,22 +127,22 @@ NextResult: تركيب الأدلة بما يلائم الخصوصية
 | الوحدة | المسؤولية |
 | --- | --- |
 | **NextVoice** المخطط | جمع ومتابعة التغذية الفردية وإظهار النتائج المخولة لمصدرها |
-| [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) | التشاور/التصويت المخول؛ تقييم التمثيل والعواقب دون كشف الاقتراع السري |
-| [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) | تنفيذ المهام التشغيلية وربط دليل الإتمام دون التصديق الذاتي على الفائدة الإنسانية |
-| [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.md) | إدارة تسليم التحول والمعالم وقرارات المشروع وطلب مراجعة نتائج مستقلة أو متناسبة |
+| [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.ar.md) | التشاور/التصويت المخول؛ تقييم التمثيل والعواقب دون كشف الاقتراع السري |
+| [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.ar.md) | تنفيذ المهام التشغيلية وربط دليل الإتمام دون التصديق الذاتي على الفائدة الإنسانية |
+| [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.ar.md) | إدارة تسليم التحول والمعالم وقرارات المشروع وطلب مراجعة نتائج مستقلة أو متناسبة |
 | **NextResult** | تنظيم الأدلة والتقييم المتمحور حول الإنسان عبر هذه المسارات |
-| [NextReport](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.md) / [NextLog](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextLog/README.md) | الإبلاغ وتاريخ التغيير القابل للتدقيق المقترحان؛ لا تنفيذ مدعى |
-| [NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.md) | الاعتماد المخول والنزاعات الموثقة المقترحان؛ لا تكامل مدعى |
+| [NextReport](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextReport/README.ar.md) / [NextLog](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextLog/README.ar.md) | الإبلاغ وتاريخ التغيير القابل للتدقيق المقترحان؛ لا تنفيذ مدعى |
+| [NextApproval](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.ar.md) | الاعتماد المخول والنزاعات الموثقة المقترحان؛ لا تكامل مدعى |
 
 ## الأساس العلمي والتوثيق
 
-تبقى تعريفات البحث والاعتراضات المفتوحة ومتطلبات الأدلة وقوالب الحالات في [NextAgora — تقييم الأثر المتمحور حول الإنسان](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.md)، بما فيه [قالب التقييم](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md). قد يستخدم [مقال الحوكمة التشاركية المخطط لمورات وإبراهيم](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/article/participatory-governance-to-institutional-transformation/README.md) NextResult **كمكون معماري مقترح** لا نظامًا متحققًا منه أو منشورًا. تبقى مناقشات البحث في NextAgora؛ أما تصميم التنفيذ فهنا.
+تبقى تعريفات البحث والاعتراضات المفتوحة ومتطلبات الأدلة وقوالب الحالات في [NextAgora — تقييم الأثر المتمحور حول الإنسان](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.ar.md)، بما فيه [قالب التقييم](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md). قد يستخدم [مقال الحوكمة التشاركية المخطط لمورات وإبراهيم](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/article/participatory-governance-to-institutional-transformation/README.ar.md) NextResult **كمكون معماري مقترح** لا نظامًا متحققًا منه أو منشورًا. تبقى مناقشات البحث في NextAgora؛ أما تصميم التنفيذ فهنا.
 
 يحتاج كل مجلد فرعي مستقبلي README وصفيًا مرتبطًا بهذا الملف. حافظ على مشاركة المتأثرين والإتاحة والموافقة والسرية والحدود القانونية وقابلية التدقيق والاعتراض. ميّز المراجعين والمساهمين البشريين عن مساعدة الذكاء الاصطناعي.
 
 **الخطوة التالية:** شارك أصحاب المصلحة المؤسسيين واختصاصيي الحقوق في تصميم مخطط للنتائج والأدلة؛ حدد بروتوكول تقييم قانونيًا ثم أنشئ نموذجًا أوليًا لتكامل محدود مع مسارات المهام والمشاريع فقط.
 
-[نظرة عامة على NextLife](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md) · [نقاش الأثر في NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.md)
+[نظرة عامة على NextLife](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.ar.md) · [نقاش الأثر في NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/discussions/human-centered-impact-assessment/README.ar.md)
 
 ## 2026-12-01 local pilot
 
