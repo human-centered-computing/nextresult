@@ -31,7 +31,11 @@ Compare starting conditions with later outcomes, including adverse effects and u
 
 **Purpose:** NextResult is the proposed NextLife application module for evaluating, verifying, documenting and communicating the **real human outcomes** of institutional decisions, feedback responses, tasks, projects and participatory votes. It asks not merely "Was the action completed?" but **"What changed for the people affected, whose rights were protected, who benefited, and who may have been harmed?"**
 
-**Status:** Architecture and documentation only. No functioning NextResult service, database, API, scoring engine, assessment pipeline or integration is deployed in this repository.
+**Status:** Local pilot backend and authenticated result views are implemented. The current ingestion stream contains NextVoice self-reported usefulness assessments; general human impact verification remains separate work.
+
+## Module-specific local result view
+
+The local pilot provides `GET /api/nextresult/modules/{moduleId}/results?page=0` under the existing `nextresult.view` and institution checks. The response echoes the module, source module, evidence level and availability. Only NextVoice and its two linked workspaces can currently read the NextVoice assessment stream. Other modules return `NOT_CONNECTED` without assigning institution-wide Voice records to them. The current rating contract has no narrative baseline, expected benefit or observed-change fields; those remain null, and self-reported scores are not independently verified human impact. This endpoint does not change ingestion or stored data.
 
 ## Module relationships
 
