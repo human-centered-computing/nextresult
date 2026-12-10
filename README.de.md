@@ -1,5 +1,7 @@
 # NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
 
+![NextResult: Bewertet Nutzen und Schäden](assets/module-cover.webp)
+
 **NextLife-Modul.**
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
@@ -13,6 +15,10 @@
 **Zweck:** NextResult ist ein geplantes NextLife-Anwendungsmodul, das die **tatsächlichen Auswirkungen** von Rückmeldungen, Entscheidungen, Aufgaben, Projekten und partizipativen Abstimmungen auf Menschen untersucht, evidenzbasiert dokumentiert und die verantwortliche Überprüfung unterstützt. Entscheidend ist nicht nur „Wurde die Maßnahme erledigt?“, sondern **„Was hat sich für die Betroffenen verbessert, wurden Rechte geschützt und wer könnte Schaden erlitten haben?“**
 
 **Status:** Bisher nur Konzept und Dokumentation; noch kein laufender Dienst, keine Datenbank, API oder automatische Integration.
+
+## Modulbeziehungen
+
+![NextResult: Bewertet Nutzen und Schäden. Freigegebene Befunde.](assets/module-relationships.de.svg)
 
 ## Repository und Modulabhängigkeiten
 

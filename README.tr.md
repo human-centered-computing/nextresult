@@ -1,5 +1,7 @@
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
+![NextResult: İnsana etkileri değerlendirir](assets/module-cover.webp)
+
 **NextLife modülü.**
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
@@ -13,6 +15,10 @@
 **Amaç:** NextResult, NextLife'ta geri bildirimlerin, kararların, görevlerin, projelerin ve katılımcı oylamaların **insanlar üzerinde oluşturduğu gerçek sonuçları değerlendiren, kanıtlarla doğrulayan ve izleyen** uygulama modülü olarak tasarlanacaktır. Temel sorumuz yalnızca “İş yapıldı mı?” değildir: **“İnsanın hayatında ne iyileşti, hakları korundu mu, kim yarar gördü ve kim zarar gördü?”**
 
 **Mevcut durum:** Yalnızca mimari ve belgelendirme hazırdır. Bu depoda çalışan NextResult servisi, API, veritabanı, otomatik değerlendirme veya kurumsal entegrasyon henüz yoktur.
+
+## Modül ilişkileri
+
+![NextResult: İnsana etkileri değerlendirir. Yayıma uygun bulgular.](assets/module-relationships.tr.svg)
 
 ## Depo ve modül bağımlılıkları
 

@@ -1,5 +1,7 @@
 # NextResult — Human-Centered Results and Impact Verification
 
+![NextResult: Evaluates human benefits and harms](assets/module-cover.webp)
+
 **NextLife module.**
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
@@ -13,6 +15,10 @@
 **Purpose:** NextResult is the proposed NextLife application module for evaluating, verifying, documenting and communicating the **real human outcomes** of institutional decisions, feedback responses, tasks, projects and participatory votes. It asks not merely "Was the action completed?" but **"What changed for the people affected, whose rights were protected, who benefited, and who may have been harmed?"**
 
 **Status:** Architecture and documentation only. No functioning NextResult service, database, API, scoring engine, assessment pipeline or integration is deployed in this repository.
+
+## Module relationships
+
+![NextResult: Evaluates human benefits and harms. Approved findings.](assets/module-relationships.en.svg)
 
 ## Repository and module dependencies
 
