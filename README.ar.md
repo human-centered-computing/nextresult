@@ -1,6 +1,31 @@
 # NextResult — النتائج المتمحورة حول الإنسان والتحقق من الأثر
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextResult · وحدة NextLife](assets/module-cover.webp)
+
+## الدور في NextLife
+
+يقيّم المنافع والأضرار التي تلحق بالناس استنادًا إلى الملاحظات والأدلة الأخرى.
+
+### النطاق وتدابير الحماية
+
+يقارن ظروف البداية بالنتائج اللاحقة ويراعي الآثار السلبية وعدم اليقين. وإكمال العمل ليس دليلًا قائمًا بذاته على تحقق الفائدة.
+
+![NextResult · مخطط علاقات الوحدة](assets/module-relationships.shared.svg)
+
+*يعرض المخطط علاقات التصميم، ولا يثبت وجود تكامل تشغيلي.*
+
+## الوحدات ذات الصلة
+
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ar.md) · يعرض النتائج المعتمدة مع حماية التفاصيل الخاصة.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.ar.md) · يدقّق بصورة مستقلة في الأدلة والإصدارات المعنية، ولا يتخذ قرارات الموافقة.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.ar.md) · يسجل قرار الشخص المخوّل بشأن نسخة المشروع التي خضعت للمراجعة.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.ar.md) · يجمع الملاحظات الفردية والتجارب المعيشة ويتابعها.
+
+## الوثائق الحالية
 
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >

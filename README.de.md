@@ -1,10 +1,27 @@
 # NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
 
-![NextResult: Bewertet Nutzen und Schäden](assets/module-cover.webp)
-
 **NextLife-Modul.**
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextResult: Bewertet Nutzen und Schäden](assets/module-cover.webp)
+
+## Rolle in NextLife
+
+Bewertet anhand von Rückmeldungen und weiteren Nachweisen, welchen Nutzen und welche Schäden Menschen erfahren.
+
+### Umfang und Schutzmaßnahmen
+
+Vergleicht Ausgangslage und spätere Ergebnisse und berücksichtigt Nachteile und Unsicherheit. Der Abschluss einer Arbeit ist für sich genommen kein Nachweis des Nutzens.
+
+## Zugehörige Module
+
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.de.md) · Berichtet über freigegebene Erkenntnisse, ohne vertrauliche Details offenzulegen.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.de.md) · Prüft Nachweise und die jeweils konkrete Fassung unabhängig. Es trifft keine Freigabeentscheidungen.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md) · Dokumentiert die Entscheidung der befugten Person zur geprüften Projektfassung.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.de.md) · Sammelt individuelle Rückmeldungen und persönliche Erfahrungen und verfolgt sie weiter.
+
+## Vorhandene Dokumentation
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
 >

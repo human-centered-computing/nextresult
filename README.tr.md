@@ -1,10 +1,27 @@
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
-![NextResult: İnsana etkileri değerlendirir](assets/module-cover.webp)
-
 **NextLife modülü.**
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextResult: İnsana etkileri değerlendirir](assets/module-cover.webp)
+
+## NextLife’taki görevi
+
+Geri bildirim ve diğer kanıtlarla insanlara sağlanan faydayı ve olası zararları değerlendirir.
+
+### Kapsam ve güvenceler
+
+Başlangıç koşullarını sonraki sonuçlarla karşılaştırır; olumsuz etkileri ve belirsizliği de inceler. İşin tamamlanması tek başına fayda kanıtı değildir.
+
+## İlgili modüller
+
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.tr.md) · Paylaşımı onaylanmış bulguları, özel ayrıntıları koruyarak raporlar.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.tr.md) · Kanıtı ve ilgili sürümü bağımsız olarak doğrular; onay kararı vermez.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.tr.md) · Yetkili insanın kararını incelenen proje sürümüyle ilişkilendirerek kaydeder.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.tr.md) · Bireysel geri bildirim ve deneyimleri toplar, sonrasında ne yapıldığının takibini sağlar.
+
+## Mevcut dokümantasyon
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >
