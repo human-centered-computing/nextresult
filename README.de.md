@@ -1,5 +1,7 @@
 # NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
 
+**NextLife-Modul.**
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
