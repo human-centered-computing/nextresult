@@ -2,6 +2,8 @@
 
 # NextResult — النتائج المتمحورة حول الإنسان والتحقق من الأثر
 
+[سير العمل والخوارزمية (بالإنجليزية)](docs/WORKFLOW.md)
+
 **وحدة NextLife.**
 
 ![NextResult · وحدة NextLife](assets/module-cover.webp)

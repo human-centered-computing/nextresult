@@ -2,6 +2,8 @@
 
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
+[İş akışı ve algoritma](docs/WORKFLOW.tr.md)
+
 **NextLife modülü.**
 
 ![NextResult: İnsana etkileri değerlendirir](assets/module-cover.webp)

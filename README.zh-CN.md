@@ -2,6 +2,8 @@
 
 # NextResult
 
+[工作流程与算法（英文）](docs/WORKFLOW.md)
+
 **NextLife 模块.**
 
 ![NextResult · NextLife 模块](assets/module-cover.webp)
