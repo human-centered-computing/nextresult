@@ -2,6 +2,8 @@
 
 # NextResult — Human-Centered Results and Impact Verification
 
+[Workflow and algorithm](docs/WORKFLOW.md)
+
 **NextLife module.**
 
 ![NextResult: Evaluates human benefits and harms](assets/module-cover.webp)

@@ -2,6 +2,8 @@
 
 # NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
 
+[Ablauf und Algorithmus (Englisch)](docs/WORKFLOW.md)
+
 **NextLife-Modul.**
 
 ![NextResult: Bewertet Nutzen und Schäden](assets/module-cover.webp)

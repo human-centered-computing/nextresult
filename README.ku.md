@@ -2,6 +2,8 @@
 
 # NextResult
 
+[Herikîna kar û algorîtma (Îngilîzî)](docs/WORKFLOW.md)
+
 **Modûla NextLife.**
 
 ![NextResult · Modûla NextLife](assets/module-cover.webp)

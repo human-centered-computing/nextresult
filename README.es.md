@@ -2,6 +2,8 @@
 
 # NextResult
 
+[Flujo de trabajo y algoritmo (inglés)](docs/WORKFLOW.md)
+
 **Módulo de NextLife.**
 
 ![NextResult · Módulo de NextLife](assets/module-cover.webp)
