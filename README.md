@@ -157,3 +157,18 @@ Local pilot receives invitation/owner self-report events from the designated nex
 ## Versioned NextVoice assessments
 
 V2 preserves original V1 records/receipts and backfills answered assessments to revision 1. The dedicated writer may send revised/withdrawn events; current state advances only to a higher revision, duplicate event IDs require the original fingerprint, and late invitations/older answers cannot erase newer evidence. Legacy revision-free V1 events remain accepted. Withdrawn scores are null and excluded from aggregate counts/means/distribution; withdrawal status remains visible. Canonical `assessment_status` is authoritative; the original constrained `rating_status` column mirrors withdrawals as DECLINED for migration compatibility. Deploy this receiver before upgrading Voice V8. Database volumes and receipts must be preserved.
+
+## How a usefulness assessment is reported
+
+```mermaid
+flowchart TD
+    A["Accept permitted NextVoice assessment events"] --> B["Validate the source and institution"]
+    B --> C["Apply the event and retain assessment state"]
+    C --> D["Serve authorized assessment views and summaries"]
+    D --> E["Label results as self-reported usefulness"]
+    D --> F["Mark unsupported modules as not connected"]
+```
+
+[Implementation](backend/src/main/java/org/hcc/nextresult/ResultApi.java) · [Tests](backend/src/test/java/org/hcc/nextresult/ApiTests.java)
+
+The diagram describes the current implementation, not deployment or browser acceptance.
